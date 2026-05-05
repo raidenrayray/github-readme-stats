@@ -61,6 +61,7 @@
     "prettier": "^3.7.3"
   },
   "dependencies": {
+    "@vercel/speed-insights": "^2.0.0",
     "axios": "^1.13.1",
     "dotenv": "^17.2.3",
     "emoji-name-map": "^2.0.3",
