@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Readme Stats - API</title>
+    <style>
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu,
+          Cantarell, sans-serif;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 2rem;
+        line-height: 1.6;
+        color: #333;
+      }
+      h1 {
+        color: #0366d6;
+      }
+      .card {
+        border: 1px solid #e1e4e8;
+        border-radius: 6px;
+        padding: 1.5rem;
+        margin: 1rem 0;
+        background: #f6f8fa;
+      }
+      code {
+        background: #f0f0f0;
+        padding: 0.2rem 0.4rem;
+        border-radius: 3px;
+        font-size: 0.9em;
+      }
+      .endpoints {
+        list-style: none;
+        padding: 0;
+      }
+      .endpoints li {
+        margin: 0.5rem 0;
+      }
+      a {
+        color: #0366d6;
+        text-decoration: none;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>GitHub Readme Stats API</h1>
+
+    <div class="card">
+      <h2>Welcome!</h2>
+      <p>
+        This is the API service for generating dynamic GitHub stats cards. The
+        API serves SVG images that can be embedded in your GitHub README files.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Available Endpoints</h2>
+      <ul class="endpoints">
+        <li><code>/api</code> - GitHub stats card</li>
+        <li><code>/api/pin</code> - Repository card</li>
+        <li><code>/api/top-langs</code> - Top languages card</li>
+        <li><code>/api/wakatime</code> - WakaTime stats card</li>
+        <li><code>/api/gist</code> - Gist card</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Documentation</h2>
+      <p>For complete documentation and usage instructions, please visit:</p>
+      <p>
+        <a href="https://github.com/anuraghazra/github-readme-stats"
+          >github.com/anuraghazra/github-readme-stats</a
+        >
+      </p>
+    </div>
+
+    <!-- Vercel Speed Insights -->
+    <script type="module">
+      import { injectSpeedInsights } from "https://esm.sh/@vercel/speed-insights";
+      injectSpeedInsights();
+    </script>
+  </body>
+</html>
